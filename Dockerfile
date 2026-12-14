@@ -1,4 +1,4 @@
-FROM debian:13.4
+FROM debian:13.8
 MAINTAINER Charles Plessy <charles.plessy@oist.jp>
 
 # Needed for cowsay…
