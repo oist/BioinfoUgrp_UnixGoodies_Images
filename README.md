@@ -44,7 +44,20 @@ may need to run `ml singularity` before pulling the image.  Then, pull it with
  - [p7-zip](https://sourceforge.net/projects/p7zip/): can uncompress and repair some large Zip files that other tools can not.
  - [pigz](http://zlib.net/pigz/): compress files faster using plenty of CPU cores.
  - [pixz](https://github.com/vasi/pixz): compress files faster using plenty of CPU cores.
+ - [squashfs-tools](https://github.com/plougher/squashfs-tools): pack a directory into a single compressed, read-only file-system image (`mksquashfs`) and list or read single files from it without mounting (`unsquashfs -l`, `unsquashfs -cat`).  The images can be bound into Singularity containers with `-B image.sqfs:/dest:image-src=/`.
  - [tabix](https://github.com/samtools/htslib): provides the bgzip command to produced indexed gzip files.
+ - [zstd](https://facebook.github.io/zstd/): fast compression with a wide range of speed and ratio.
+
+### Data, tables and logs
+
+ - [jq](https://jqlang.org/): query and reshape JSON (Nextflow `params_*.json`, MultiQC `multiqc_data.json`, NCBI Datasets reports).
+ - [lnav](https://lnav.org/): log navigator with search, filters and time ranges (`nextflow.log`, Slurm logs).
+ - [miller](https://miller.readthedocs.io/): `mlr`, join, sort, filter and summarise TSV and CSV by column name.
+ - [parallel](https://www.gnu.org/software/parallel/): GNU parallel, run many short commands inside one Slurm job.
+ - [pv](https://www.ivarch.com/programs/pv.shtml): show the progress of a pipe, or cap its rate (`pv -L 50m`) to spare shared storage.
+ - [visidata](https://www.visidata.org/): browse, sort and summarise large tables in the terminal.
+ - [xxhash](https://xxhash.com/): `xxhsum`, checksums much faster than md5 for manifests of large files.
+ - [yq](https://kislyuk.github.io/yq/): jq for YAML (per-pair statistics files, `software_versions.yml`).
 
 ### File transfers
 
@@ -84,6 +97,7 @@ may need to run `ml singularity` before pulling the image.  Then, pull it with
  - [hyperfine](https://github.com/sharkdp/hyperfine): command-line benchmarking tool.
  - [libsixel](https://saitoha.github.io/libsixel/): display images in your terminal!
  - [mawk](https://invisible-island.net/mawk/): the AWK found on some minimal footprint containers.
+ - [moreutils](https://joeyh.name/code/moreutils/): `sponge` (rewrite a file in place from a pipe), `ts` (timestamp lines), `vidir`, `chronic` and more.
  - [screenfetch](https://github.com/KittyKatt/screenFetch): the bash screenshot information tool.
  - [terminaltexteffects](https://chrisbuilds.github.io/terminaltexteffects/appguide/): inline visual effects in the terminal.
  - [tmux](https://github.com/tmux/tmux/), with sixel support
